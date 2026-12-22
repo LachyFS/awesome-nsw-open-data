@@ -1,46 +1,60 @@
 # Contributing to Awesome NSW Open Data
 
-Thanks for helping make NSW government data more discoverable!
+Thanks for helping make NSW data easier to find and use.
 
-## How to contribute
+## Fix a link or a detail
 
-### Adding a new dataset
+Government links break often, so fixes are especially useful. Open a pull request, or open an issue with:
 
-1. Fork the repo and create a branch
-2. Add the dataset to the appropriate section in `README.md`
-3. Include: **name**, **URL**, **format**, and a brief **description**
-4. Submit a PR with a short explanation of what the dataset contains and why it's useful
+- the broken link and the section it is in
+- what is wrong
+- a replacement link, if you found one
 
-### What we're looking for
+## Add a dataset
 
-- NSW state government datasets, APIs, or data sources not already listed
-- Data from NSW statutory authorities, commissions, and independent bodies
-- Corrections to broken URLs (government links break constantly)
-- Format or access updates (e.g., a dataset that was PDF-only is now available as CSV)
-- New project ideas with specific data source references
+1. Fork the repo and create a branch.
+2. Add a row to the section of `README.md` that fits best.
+3. Open a pull request that says what the dataset contains and why it is useful.
 
-### What we're NOT looking for
+Every dataset table uses the same four columns:
 
-- Federal/Commonwealth datasets (unless specifically NSW-relevant, like ABS regional data)
-- Commercial/paid data sources
-- Datasets that require ethics approval or formal data sharing agreements to access
-- Personal opinions on government policy
+```markdown
+| Dataset | What you get | Format | Updates |
+|---|---|---|---|
+| [Dataset name](https://example.nsw.gov.au/dataset) | What each record tells you, and the period covered | CSV | Monthly |
+```
 
-### Style guide
+Add a label where it applies:
 
-- Use Australian English
-- Keep descriptions concise (one line where possible)
-- Link to the most direct/stable URL (prefer permanent dataset pages over search results)
-- For PDF-only data, note that in the format column
-- Use `|` table formatting consistent with existing sections
+| Label | Where it goes | Meaning |
+|---|---|---|
+| 🔑 | After the format | Needs a free API key |
+| 🌐 | After the format | View or search online only, with no bulk download |
+| ⚠️ | After the name | Old, partial or restricted. Explain why in the description |
 
-### Reporting broken links
+If the data is only published as a PDF, add it to "Stuck in PDFs" instead.
 
-Open an issue with:
-- The broken URL
-- Which section it's in
-- A replacement URL if you can find one
+## What belongs here
+
+- Data from NSW Government agencies, councils, statutory authorities and independent bodies
+- National datasets that are useful for NSW, such as ABS regional data
+- Community projects that make NSW Government data easier to use
+
+## What doesn't
+
+- Paid or subscription-only sources
+- Data that needs ethics approval or a formal agreement to access
+- Opinions on government policy
+
+## Style
+
+- Use Australian English and plain words.
+- Say what the data is, not how exciting it is.
+- Keep each description to one or two short sentences.
+- Explain acronyms the first time you use them.
+- Link to the dataset's own page rather than a search result or home page.
+- Open the link before you submit it. Some portals send a renamed dataset to a general listing page instead of showing an error.
 
 ## Code of conduct
 
-Be respectful and constructive. This is a data catalog, not a political forum.
+Be respectful and constructive. This is a data catalogue, not a political forum.
